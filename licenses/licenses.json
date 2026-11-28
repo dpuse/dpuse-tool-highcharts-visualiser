@@ -3,7 +3,6 @@
         "licenses": "Custom: https://www.highcharts.com/license",
         "repository": "https://github.com/highcharts/highcharts-dist",
         "publisher": "Highsoft AS",
-        "email": "support@highcharts.com",
         "path": "node_modules/highcharts",
         "licenseFile": "downloads/highcharts@13.1.1-LICENSE.txt"
     }
