@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-tool-highcharts-visualiser",
-    "version": "1.0.116",
+    "version": "1.0.117",
     "private": false,
     "description": "A TypeScript wrapper for Highcharts that implements the Data Positioning chart-rendering interface. It optimizes browser memory usage by maintaining a single Highcharts instance shared across all presenters, loading optional modules only as needed.",
     "license": "MIT",
@@ -81,6 +81,6 @@
         "vite": "^8.4.0",
         "vite-plugin-dts": "^5.1.2",
         "vitest": "^5.1.2",
-        "wrangler": "^4.169.0"
+        "wrangler": "^4.171.0"
     }
 }
