@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.14.0",
-    "generatedAt": "2026-11-28T12:02:14.374Z",
+    "generatedAt": "2026-12-19T16:47:11.137Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -21,8 +21,8 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 27728,
-      "gzip": 1161,
+      "uncompressed": 30814,
+      "gzip": 1867,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -31,30 +31,30 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 3139,
-      "gzip": 388,
+      "uncompressed": 3149,
+      "gzip": 385,
       "brotli": 0,
-      "parent": "dist/AnimationUtilities-D1QHlSZB.js"
+      "parent": "dist/AnimationUtilities-CC86hooU.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 445,
-      "gzip": 177,
+      "uncompressed": 443,
+      "gzip": 175,
       "brotli": 0,
-      "parent": "dist/BorderRadius-B1BSl0t_.js"
+      "parent": "dist/BorderRadius-Ba-d77rN.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 3982,
-      "gzip": 454,
+      "uncompressed": 3934,
+      "gzip": 437,
       "brotli": 0,
-      "parent": "dist/CenteredUtilities-rJWr3V1E.js"
+      "parent": "dist/CenteredUtilities-DJVQlg5l.js"
     },
     {
       "kind": "chunk",
@@ -62,9 +62,9 @@
       "type": "other",
       "format": "other",
       "uncompressed": 1305,
-      "gzip": 266,
+      "gzip": 264,
       "brotli": 0,
-      "parent": "dist/SVGElement-DaW6LTy6.js"
+      "parent": "dist/SVGElement-DSga9R1c.js"
     },
     {
       "kind": "chunk",
@@ -72,9 +72,9 @@
       "type": "other",
       "format": "other",
       "uncompressed": 1223,
-      "gzip": 276,
+      "gzip": 273,
       "brotli": 0,
-      "parent": "dist/SeriesRegistry-DbYyPO_9.js"
+      "parent": "dist/SeriesRegistry-BpQ-TOAI.js"
     },
     {
       "kind": "chunk",
@@ -82,9 +82,9 @@
       "type": "other",
       "format": "other",
       "uncompressed": 553,
-      "gzip": 186,
+      "gzip": 181,
       "brotli": 0,
-      "parent": "dist/TextPath-BJUB9q7B.js"
+      "parent": "dist/TextPath-Df283dUN.js"
     },
     {
       "kind": "chunk",
@@ -92,39 +92,39 @@
       "type": "other",
       "format": "other",
       "uncompressed": 1105,
-      "gzip": 273,
+      "gzip": 272,
       "brotli": 0,
-      "parent": "dist/dependency-wheel.src-D1iLdye7.js"
+      "parent": "dist/dependency-wheel.src-CExTezDC.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 3356,
-      "gzip": 413,
+      "uncompressed": 3364,
+      "gzip": 410,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 503,
-      "gzip": 197,
+      "uncompressed": 519,
+      "gzip": 195,
       "brotli": 0,
-      "parent": "dist/pattern-fill.src-DkmvcAg7.js"
+      "parent": "dist/pattern-fill.src-Dhpb5me4.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 1979,
-      "gzip": 308,
+      "uncompressed": 2008,
+      "gzip": 306,
       "brotli": 0,
-      "parent": "dist/sankey.src-CN7-bWiO.js"
+      "parent": "dist/sankey.src-iodHULoj.js"
     },
     {
       "kind": "chunk",
@@ -132,85 +132,85 @@
       "type": "other",
       "format": "other",
       "uncompressed": 225,
-      "gzip": 147,
+      "gzip": 145,
       "brotli": 0,
-      "parent": "dist/streamgraph.src-BTolu_Qd.js"
+      "parent": "dist/streamgraph.src-CCfXQzeT.js"
     },
     {
       "kind": "asset",
-      "name": "dist/AnimationUtilities-D1QHlSZB.js",
+      "name": "dist/AnimationUtilities-CC86hooU.js",
       "type": "script",
-      "uncompressed": 34293,
-      "gzip": 12138,
+      "uncompressed": 34253,
+      "gzip": 12112,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/BorderRadius-B1BSl0t_.js",
+      "name": "dist/BorderRadius-Ba-d77rN.js",
       "type": "script",
-      "uncompressed": 4688,
-      "gzip": 1961,
+      "uncompressed": 4682,
+      "gzip": 1960,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/CenteredUtilities-rJWr3V1E.js",
+      "name": "dist/CenteredUtilities-DJVQlg5l.js",
       "type": "script",
-      "uncompressed": 59173,
-      "gzip": 20197,
+      "uncompressed": 59079,
+      "gzip": 20164,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/dependency-wheel.src-D1iLdye7.js",
+      "name": "dist/dependency-wheel.src-CExTezDC.js",
       "type": "script",
-      "uncompressed": 5580,
-      "gzip": 2203,
+      "uncompressed": 5578,
+      "gzip": 2200,
       "brotli": 0
     },
     {
       "kind": "asset",
       "name": "dist/dpuse-tool-highcharts-visualiser.es.js",
       "type": "script",
-      "uncompressed": 413921,
-      "gzip": 117834,
+      "uncompressed": 413751,
+      "gzip": 117605,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/highchartsMoreCustom-DV98jQNq.js",
+      "name": "dist/highchartsMoreCustom-C-KRTbcr.js",
       "type": "script",
-      "uncompressed": 55210,
-      "gzip": 17865,
+      "uncompressed": 55182,
+      "gzip": 17839,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/pattern-fill.src-DkmvcAg7.js",
+      "name": "dist/pattern-fill.src-Dhpb5me4.js",
       "type": "script",
-      "uncompressed": 8832,
-      "gzip": 3187,
+      "uncompressed": 8835,
+      "gzip": 3193,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/sankey.src-CN7-bWiO.js",
+      "name": "dist/sankey.src-iodHULoj.js",
       "type": "script",
-      "uncompressed": 16233,
-      "gzip": 5686,
+      "uncompressed": 16237,
+      "gzip": 5660,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/SeriesRegistry-DbYyPO_9.js",
+      "name": "dist/SeriesRegistry-BpQ-TOAI.js",
       "type": "script",
-      "uncompressed": 20330,
-      "gzip": 7966,
+      "uncompressed": 20318,
+      "gzip": 7956,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/streamgraph.src-BTolu_Qd.js",
+      "name": "dist/streamgraph.src-CCfXQzeT.js",
       "type": "script",
       "uncompressed": 715,
       "gzip": 456,
@@ -218,18 +218,18 @@
     },
     {
       "kind": "asset",
-      "name": "dist/SVGElement-DaW6LTy6.js",
+      "name": "dist/SVGElement-DSga9R1c.js",
       "type": "script",
-      "uncompressed": 16509,
-      "gzip": 6118,
+      "uncompressed": 16507,
+      "gzip": 6116,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/TextPath-BJUB9q7B.js",
+      "name": "dist/TextPath-Df283dUN.js",
       "type": "script",
-      "uncompressed": 4704,
-      "gzip": 2060,
+      "uncompressed": 4692,
+      "gzip": 2053,
       "brotli": 0
     },
     {
@@ -244,8 +244,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/A11yI18n.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1955,
-      "gzip": 764,
+      "uncompressed": 1941,
+      "gzip": 754,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -262,7 +262,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 5258,
-      "gzip": 1586,
+      "gzip": 1589,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -295,8 +295,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/Components/AnnotationsA11y.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1660,
-      "gzip": 631,
+      "uncompressed": 1648,
+      "gzip": 622,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -313,7 +313,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1880,
-      "gzip": 630,
+      "gzip": 627,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -329,8 +329,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/Components/InfoRegionsComponent.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 9608,
-      "gzip": 2500,
+      "uncompressed": 9584,
+      "gzip": 2484,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -346,8 +346,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/Components/LegendComponent.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 6712,
-      "gzip": 2004,
+      "uncompressed": 6694,
+      "gzip": 1994,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -364,7 +364,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 5129,
-      "gzip": 1371,
+      "gzip": 1370,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -381,7 +381,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3642,
-      "gzip": 1138,
+      "gzip": 1139,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -398,7 +398,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 6216,
-      "gzip": 1598,
+      "gzip": 1595,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -414,8 +414,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/Components/SeriesComponent/ForcedMarkers.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2664,
-      "gzip": 743,
+      "uncompressed": 2658,
+      "gzip": 748,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -432,7 +432,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3536,
-      "gzip": 1052,
+      "gzip": 1048,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -449,7 +449,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1274,
-      "gzip": 439,
+      "gzip": 441,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -465,8 +465,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/Components/SeriesComponent/SeriesDescriber.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 7879,
-      "gzip": 2118,
+      "uncompressed": 7825,
+      "gzip": 2100,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -482,8 +482,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/Components/SeriesComponent/SeriesKeyboardNavigation.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 8412,
-      "gzip": 2330,
+      "uncompressed": 8402,
+      "gzip": 2323,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -516,8 +516,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/FocusBorder.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3367,
-      "gzip": 1082,
+      "uncompressed": 3353,
+      "gzip": 1075,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -533,8 +533,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/HighContrastMode.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1230,
-      "gzip": 539,
+      "uncompressed": 1214,
+      "gzip": 521,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -551,7 +551,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2666,
-      "gzip": 517,
+      "gzip": 516,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -568,7 +568,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 5530,
-      "gzip": 1489,
+      "gzip": 1493,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -602,7 +602,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1499,
-      "gzip": 598,
+      "gzip": 597,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -618,8 +618,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/Options/DeprecatedOptions.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3592,
-      "gzip": 938,
+      "uncompressed": 3576,
+      "gzip": 941,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -653,7 +653,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3027,
-      "gzip": 1110,
+      "gzip": 1115,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -669,8 +669,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/ProxyProvider.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4159,
-      "gzip": 1135,
+      "uncompressed": 4156,
+      "gzip": 1136,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -687,7 +687,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1105,
-      "gzip": 408,
+      "gzip": 406,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -703,8 +703,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/Utils/ChartUtilities.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3782,
-      "gzip": 1233,
+      "uncompressed": 3725,
+      "gzip": 1204,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -721,7 +721,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 373,
-      "gzip": 185,
+      "gzip": 186,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -754,8 +754,8 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/Utils/HTMLUtilities.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3618,
-      "gzip": 1242,
+      "uncompressed": 3552,
+      "gzip": 1204,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -771,10 +771,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Animation/AnimationUtilities.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1312,
+      "uncompressed": 1311,
       "gzip": 607,
       "brotli": 0,
-      "parent": "dist/AnimationUtilities-D1QHlSZB.js"
+      "parent": "dist/AnimationUtilities-CC86hooU.js"
     },
     {
       "kind": "filesystem",
@@ -788,10 +788,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Animation/Fx.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3243,
-      "gzip": 1240,
+      "uncompressed": 3241,
+      "gzip": 1242,
       "brotli": 0,
-      "parent": "dist/AnimationUtilities-D1QHlSZB.js"
+      "parent": "dist/AnimationUtilities-CC86hooU.js"
     },
     {
       "kind": "filesystem",
@@ -805,8 +805,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Axis/Axis.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 33803,
-      "gzip": 10046,
+      "uncompressed": 33790,
+      "gzip": 10039,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -822,8 +822,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Axis/AxisDefaults.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2215,
-      "gzip": 740,
+      "uncompressed": 2209,
+      "gzip": 738,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -840,7 +840,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1386,
-      "gzip": 618,
+      "gzip": 617,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -856,8 +856,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Axis/LogarithmicAxis.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1542,
-      "gzip": 641,
+      "uncompressed": 1541,
+      "gzip": 637,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -874,7 +874,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1064,
-      "gzip": 482,
+      "gzip": 480,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -890,7 +890,7 @@
       "name": "node_modules/highcharts/es-modules/Core/Axis/PlotLineOrBand/PlotLineOrBand.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3627,
+      "uncompressed": 3622,
       "gzip": 1472,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
@@ -907,8 +907,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Axis/PlotLineOrBand/PlotLineOrBandAxis.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2071,
-      "gzip": 751,
+      "uncompressed": 2070,
+      "gzip": 750,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -924,10 +924,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Axis/RadialAxis.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 12670,
-      "gzip": 3833,
+      "uncompressed": 12651,
+      "gzip": 3827,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -944,7 +944,7 @@
       "uncompressed": 669,
       "gzip": 267,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -959,7 +959,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2774,
-      "gzip": 921,
+      "gzip": 919,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -975,8 +975,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Axis/Stacking/StackingAxis.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4623,
-      "gzip": 1631,
+      "uncompressed": 4616,
+      "gzip": 1624,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -992,10 +992,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Axis/Stacking/StackItem.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2926,
-      "gzip": 1263,
+      "uncompressed": 2925,
+      "gzip": 1262,
       "brotli": 0,
-      "parent": "dist/CenteredUtilities-rJWr3V1E.js"
+      "parent": "dist/CenteredUtilities-DJVQlg5l.js"
     },
     {
       "kind": "filesystem",
@@ -1009,8 +1009,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Axis/Tick.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 7420,
-      "gzip": 2631,
+      "uncompressed": 7419,
+      "gzip": 2630,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1026,10 +1026,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Axis/WaterfallAxis.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1128,
-      "gzip": 460,
+      "uncompressed": 1125,
+      "gzip": 458,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -1043,8 +1043,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Chart/Chart.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 30540,
-      "gzip": 9221,
+      "uncompressed": 30533,
+      "gzip": 9219,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1061,9 +1061,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 665,
-      "gzip": 344,
+      "gzip": 345,
       "brotli": 0,
-      "parent": "dist/AnimationUtilities-D1QHlSZB.js"
+      "parent": "dist/AnimationUtilities-CC86hooU.js"
     },
     {
       "kind": "filesystem",
@@ -1077,10 +1077,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Color/Color.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2809,
-      "gzip": 1044,
+      "uncompressed": 2804,
+      "gzip": 1042,
       "brotli": 0,
-      "parent": "dist/AnimationUtilities-D1QHlSZB.js"
+      "parent": "dist/AnimationUtilities-CC86hooU.js"
     },
     {
       "kind": "filesystem",
@@ -1094,8 +1094,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Color/Palette.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2071,
-      "gzip": 899,
+      "uncompressed": 2062,
+      "gzip": 894,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1114,7 +1114,7 @@
       "uncompressed": 241,
       "gzip": 129,
       "brotli": 0,
-      "parent": "dist/AnimationUtilities-D1QHlSZB.js"
+      "parent": "dist/AnimationUtilities-CC86hooU.js"
     },
     {
       "kind": "filesystem",
@@ -1128,10 +1128,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Defaults.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4407,
-      "gzip": 1462,
+      "uncompressed": 4391,
+      "gzip": 1445,
       "brotli": 0,
-      "parent": "dist/AnimationUtilities-D1QHlSZB.js"
+      "parent": "dist/AnimationUtilities-CC86hooU.js"
     },
     {
       "kind": "filesystem",
@@ -1145,10 +1145,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Foundation.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 328,
-      "gzip": 162,
+      "uncompressed": 322,
+      "gzip": 166,
       "brotli": 0,
-      "parent": "dist/CenteredUtilities-rJWr3V1E.js"
+      "parent": "dist/CenteredUtilities-DJVQlg5l.js"
     },
     {
       "kind": "filesystem",
@@ -1162,7 +1162,7 @@
       "name": "node_modules/highcharts/es-modules/Core/Geometry/GeometryUtilities.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 623,
+      "uncompressed": 617,
       "gzip": 297,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
@@ -1179,10 +1179,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Globals.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1247,
+      "uncompressed": 1241,
       "gzip": 572,
       "brotli": 0,
-      "parent": "dist/AnimationUtilities-D1QHlSZB.js"
+      "parent": "dist/AnimationUtilities-CC86hooU.js"
     },
     {
       "kind": "filesystem",
@@ -1196,8 +1196,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Legend/Legend.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 15727,
-      "gzip": 4559,
+      "uncompressed": 15717,
+      "gzip": 4550,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1216,7 +1216,7 @@
       "uncompressed": 1235,
       "gzip": 606,
       "brotli": 0,
-      "parent": "dist/CenteredUtilities-rJWr3V1E.js"
+      "parent": "dist/CenteredUtilities-DJVQlg5l.js"
     },
     {
       "kind": "filesystem",
@@ -1230,8 +1230,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Pointer.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 15877,
-      "gzip": 4478,
+      "uncompressed": 15834,
+      "gzip": 4444,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1247,10 +1247,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Renderer/HTML/AST.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3927,
-      "gzip": 1791,
+      "uncompressed": 3923,
+      "gzip": 1789,
       "brotli": 0,
-      "parent": "dist/SeriesRegistry-DbYyPO_9.js"
+      "parent": "dist/SeriesRegistry-BpQ-TOAI.js"
     },
     {
       "kind": "filesystem",
@@ -1265,7 +1265,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3198,
-      "gzip": 1162,
+      "gzip": 1161,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1281,8 +1281,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Renderer/RendererUtilities.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1662,
-      "gzip": 647,
+      "uncompressed": 1652,
+      "gzip": 638,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1298,10 +1298,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Renderer/SVG/SVGElement.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 15204,
+      "uncompressed": 15202,
       "gzip": 5852,
       "brotli": 0,
-      "parent": "dist/SVGElement-DaW6LTy6.js"
+      "parent": "dist/SVGElement-DSga9R1c.js"
     },
     {
       "kind": "filesystem",
@@ -1315,8 +1315,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Renderer/SVG/SVGLabel.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5770,
-      "gzip": 1671,
+      "uncompressed": 5767,
+      "gzip": 1670,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1333,7 +1333,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 10556,
-      "gzip": 3763,
+      "gzip": 3758,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1349,8 +1349,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Renderer/SVG/Symbols.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3186,
-      "gzip": 891,
+      "uncompressed": 3156,
+      "gzip": 868,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1366,8 +1366,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Renderer/SVG/TextBuilder.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5285,
-      "gzip": 1792,
+      "uncompressed": 5279,
+      "gzip": 1788,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1384,7 +1384,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1280,
-      "gzip": 473,
+      "gzip": 472,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1400,8 +1400,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Series/DataLabel.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 7704,
-      "gzip": 2621,
+      "uncompressed": 7697,
+      "gzip": 2616,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1417,7 +1417,7 @@
       "name": "node_modules/highcharts/es-modules/Core/Series/OverlappingDataLabels.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2871,
+      "uncompressed": 2867,
       "gzip": 1064,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
@@ -1434,10 +1434,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Series/Point.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 10826,
+      "uncompressed": 10823,
       "gzip": 3888,
       "brotli": 0,
-      "parent": "dist/SeriesRegistry-DbYyPO_9.js"
+      "parent": "dist/SeriesRegistry-BpQ-TOAI.js"
     },
     {
       "kind": "filesystem",
@@ -1451,10 +1451,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Series/Series.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 37327,
-      "gzip": 12227,
+      "uncompressed": 37313,
+      "gzip": 12229,
       "brotli": 0,
-      "parent": "dist/CenteredUtilities-rJWr3V1E.js"
+      "parent": "dist/CenteredUtilities-DJVQlg5l.js"
     },
     {
       "kind": "filesystem",
@@ -1468,10 +1468,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Series/SeriesDefaults.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1265,
+      "uncompressed": 1264,
       "gzip": 555,
       "brotli": 0,
-      "parent": "dist/CenteredUtilities-rJWr3V1E.js"
+      "parent": "dist/CenteredUtilities-DJVQlg5l.js"
     },
     {
       "kind": "filesystem",
@@ -1486,9 +1486,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 656,
-      "gzip": 311,
+      "gzip": 310,
       "brotli": 0,
-      "parent": "dist/SeriesRegistry-DbYyPO_9.js"
+      "parent": "dist/SeriesRegistry-BpQ-TOAI.js"
     },
     {
       "kind": "filesystem",
@@ -1502,10 +1502,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Templating.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3698,
-      "gzip": 1699,
+      "uncompressed": 3693,
+      "gzip": 1695,
       "brotli": 0,
-      "parent": "dist/SeriesRegistry-DbYyPO_9.js"
+      "parent": "dist/SeriesRegistry-BpQ-TOAI.js"
     },
     {
       "kind": "filesystem",
@@ -1522,7 +1522,7 @@
       "uncompressed": 2139,
       "gzip": 819,
       "brotli": 0,
-      "parent": "dist/AnimationUtilities-D1QHlSZB.js"
+      "parent": "dist/AnimationUtilities-CC86hooU.js"
     },
     {
       "kind": "filesystem",
@@ -1536,8 +1536,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Tooltip.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 15485,
-      "gzip": 5062,
+      "uncompressed": 15477,
+      "gzip": 5056,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1553,10 +1553,10 @@
       "name": "node_modules/highcharts/es-modules/Core/Utilities.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1510,
-      "gzip": 748,
+      "uncompressed": 1500,
+      "gzip": 742,
       "brotli": 0,
-      "parent": "dist/AnimationUtilities-D1QHlSZB.js"
+      "parent": "dist/AnimationUtilities-CC86hooU.js"
     },
     {
       "kind": "filesystem",
@@ -1570,10 +1570,10 @@
       "name": "node_modules/highcharts/es-modules/Data/ColumnUtils.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 736,
-      "gzip": 368,
+      "uncompressed": 721,
+      "gzip": 354,
       "brotli": 0,
-      "parent": "dist/CenteredUtilities-rJWr3V1E.js"
+      "parent": "dist/CenteredUtilities-DJVQlg5l.js"
     },
     {
       "kind": "filesystem",
@@ -1587,10 +1587,10 @@
       "name": "node_modules/highcharts/es-modules/Data/DataTableCore.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2053,
-      "gzip": 743,
+      "uncompressed": 2049,
+      "gzip": 741,
       "brotli": 0,
-      "parent": "dist/CenteredUtilities-rJWr3V1E.js"
+      "parent": "dist/CenteredUtilities-DJVQlg5l.js"
     },
     {
       "kind": "filesystem",
@@ -1604,10 +1604,10 @@
       "name": "node_modules/highcharts/es-modules/Extensions/BorderRadius.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4243,
-      "gzip": 1784,
+      "uncompressed": 4239,
+      "gzip": 1785,
       "brotli": 0,
-      "parent": "dist/BorderRadius-B1BSl0t_.js"
+      "parent": "dist/BorderRadius-Ba-d77rN.js"
     },
     {
       "kind": "filesystem",
@@ -1622,9 +1622,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3136,
-      "gzip": 1185,
+      "gzip": 1184,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -1638,10 +1638,10 @@
       "name": "node_modules/highcharts/es-modules/Extensions/Pane/PaneComposition.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1479,
-      "gzip": 605,
+      "uncompressed": 1473,
+      "gzip": 601,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -1656,9 +1656,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 357,
-      "gzip": 196,
+      "gzip": 195,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -1672,10 +1672,10 @@
       "name": "node_modules/highcharts/es-modules/Extensions/PatternFill.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 8265,
-      "gzip": 2911,
+      "uncompressed": 8254,
+      "gzip": 2922,
       "brotli": 0,
-      "parent": "dist/pattern-fill.src-DkmvcAg7.js"
+      "parent": "dist/pattern-fill.src-Dhpb5me4.js"
     },
     {
       "kind": "filesystem",
@@ -1690,7 +1690,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 5196,
-      "gzip": 1695,
+      "gzip": 1693,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1707,9 +1707,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2306,
-      "gzip": 1093,
+      "gzip": 1095,
       "brotli": 0,
-      "parent": "dist/TextPath-BJUB9q7B.js"
+      "parent": "dist/TextPath-Df283dUN.js"
     },
     {
       "kind": "filesystem",
@@ -1723,8 +1723,8 @@
       "name": "node_modules/highcharts/es-modules/Extensions/Themes/Adaptive.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 20554,
-      "gzip": 2322,
+      "uncompressed": 17859,
+      "gzip": 1744,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1740,8 +1740,8 @@
       "name": "node_modules/highcharts/es-modules/masters/highcharts.src.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2226,
-      "gzip": 818,
+      "uncompressed": 2223,
+      "gzip": 813,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1758,7 +1758,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 271,
-      "gzip": 168,
+      "gzip": 167,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1777,7 +1777,7 @@
       "uncompressed": 11,
       "gzip": 28,
       "brotli": 0,
-      "parent": "dist/dependency-wheel.src-D1iLdye7.js"
+      "parent": "dist/dependency-wheel.src-CExTezDC.js"
     },
     {
       "kind": "filesystem",
@@ -1791,10 +1791,10 @@
       "name": "node_modules/highcharts/es-modules/masters/modules/pattern-fill.src.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 64,
-      "gzip": 79,
+      "uncompressed": 62,
+      "gzip": 75,
       "brotli": 0,
-      "parent": "dist/pattern-fill.src-DkmvcAg7.js"
+      "parent": "dist/pattern-fill.src-Dhpb5me4.js"
     },
     {
       "kind": "filesystem",
@@ -1811,7 +1811,7 @@
       "uncompressed": 11,
       "gzip": 28,
       "brotli": 0,
-      "parent": "dist/sankey.src-CN7-bWiO.js"
+      "parent": "dist/sankey.src-iodHULoj.js"
     },
     {
       "kind": "filesystem",
@@ -1849,8 +1849,8 @@
       "name": "node_modules/highcharts/es-modules/Series/Area/AreaSeries.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3737,
-      "gzip": 1457,
+      "uncompressed": 3730,
+      "gzip": 1450,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1883,10 +1883,10 @@
       "name": "node_modules/highcharts/es-modules/Series/AreaRange/AreaRangePoint.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1405,
-      "gzip": 394,
+      "uncompressed": 1406,
+      "gzip": 393,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -1900,10 +1900,10 @@
       "name": "node_modules/highcharts/es-modules/Series/AreaRange/AreaRangeSeries.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5263,
+      "uncompressed": 5266,
       "gzip": 1740,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -1918,7 +1918,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 298,
-      "gzip": 171,
+      "gzip": 166,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1935,9 +1935,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 214,
-      "gzip": 138,
+      "gzip": 137,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -1952,7 +1952,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 140,
-      "gzip": 114,
+      "gzip": 113,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1968,10 +1968,10 @@
       "name": "node_modules/highcharts/es-modules/Series/CenteredUtilities.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 968,
-      "gzip": 520,
+      "uncompressed": 962,
+      "gzip": 516,
       "brotli": 0,
-      "parent": "dist/CenteredUtilities-rJWr3V1E.js"
+      "parent": "dist/CenteredUtilities-DJVQlg5l.js"
     },
     {
       "kind": "filesystem",
@@ -1986,7 +1986,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1107,
-      "gzip": 496,
+      "gzip": 493,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2002,10 +2002,10 @@
       "name": "node_modules/highcharts/es-modules/Series/Column/ColumnSeries.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 7841,
-      "gzip": 3012,
+      "uncompressed": 7842,
+      "gzip": 3013,
       "brotli": 0,
-      "parent": "dist/CenteredUtilities-rJWr3V1E.js"
+      "parent": "dist/CenteredUtilities-DJVQlg5l.js"
     },
     {
       "kind": "filesystem",
@@ -2022,7 +2022,7 @@
       "uncompressed": 512,
       "gzip": 285,
       "brotli": 0,
-      "parent": "dist/CenteredUtilities-rJWr3V1E.js"
+      "parent": "dist/CenteredUtilities-DJVQlg5l.js"
     },
     {
       "kind": "filesystem",
@@ -2036,10 +2036,10 @@
       "name": "node_modules/highcharts/es-modules/Series/ColumnRange/ColumnRangePoint.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 238,
+      "uncompressed": 236,
       "gzip": 140,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -2053,10 +2053,10 @@
       "name": "node_modules/highcharts/es-modules/Series/ColumnRange/ColumnRangeSeries.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2014,
-      "gzip": 806,
+      "uncompressed": 2013,
+      "gzip": 808,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -2073,7 +2073,7 @@
       "uncompressed": 137,
       "gzip": 111,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -2088,9 +2088,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 870,
-      "gzip": 412,
+      "gzip": 411,
       "brotli": 0,
-      "parent": "dist/dependency-wheel.src-D1iLdye7.js"
+      "parent": "dist/dependency-wheel.src-CExTezDC.js"
     },
     {
       "kind": "filesystem",
@@ -2104,10 +2104,10 @@
       "name": "node_modules/highcharts/es-modules/Series/DependencyWheel/DependencyWheelSeries.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3245,
-      "gzip": 1275,
+      "uncompressed": 3243,
+      "gzip": 1274,
       "brotli": 0,
-      "parent": "dist/dependency-wheel.src-D1iLdye7.js"
+      "parent": "dist/dependency-wheel.src-CExTezDC.js"
     },
     {
       "kind": "filesystem",
@@ -2122,9 +2122,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 349,
-      "gzip": 216,
+      "gzip": 215,
       "brotli": 0,
-      "parent": "dist/dependency-wheel.src-D1iLdye7.js"
+      "parent": "dist/dependency-wheel.src-CExTezDC.js"
     },
     {
       "kind": "filesystem",
@@ -2138,8 +2138,8 @@
       "name": "node_modules/highcharts/es-modules/Series/Line/LineSeries.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2105,
-      "gzip": 916,
+      "uncompressed": 2100,
+      "gzip": 914,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2156,9 +2156,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3246,
-      "gzip": 1120,
+      "gzip": 1118,
       "brotli": 0,
-      "parent": "dist/sankey.src-CN7-bWiO.js"
+      "parent": "dist/sankey.src-iodHULoj.js"
     },
     {
       "kind": "filesystem",
@@ -2172,8 +2172,8 @@
       "name": "node_modules/highcharts/es-modules/Series/Pie/PieDataLabel.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 6222,
-      "gzip": 2082,
+      "uncompressed": 6219,
+      "gzip": 2086,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2190,7 +2190,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2190,
-      "gzip": 867,
+      "gzip": 866,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2206,8 +2206,8 @@
       "name": "node_modules/highcharts/es-modules/Series/Pie/PieSeries.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4133,
-      "gzip": 1540,
+      "uncompressed": 4131,
+      "gzip": 1538,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2224,7 +2224,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 618,
-      "gzip": 341,
+      "gzip": 340,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2240,10 +2240,10 @@
       "name": "node_modules/highcharts/es-modules/Series/PolarComposition.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 14056,
-      "gzip": 4316,
+      "uncompressed": 14054,
+      "gzip": 4304,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -2257,10 +2257,10 @@
       "name": "node_modules/highcharts/es-modules/Series/RangeDataLabel.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1525,
-      "gzip": 645,
+      "uncompressed": 1521,
+      "gzip": 646,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -2274,10 +2274,10 @@
       "name": "node_modules/highcharts/es-modules/Series/Sankey/SankeyColumnComposition.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1845,
-      "gzip": 781,
+      "uncompressed": 1833,
+      "gzip": 777,
       "brotli": 0,
-      "parent": "dist/TextPath-BJUB9q7B.js"
+      "parent": "dist/TextPath-Df283dUN.js"
     },
     {
       "kind": "filesystem",
@@ -2292,9 +2292,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 787,
-      "gzip": 348,
+      "gzip": 347,
       "brotli": 0,
-      "parent": "dist/sankey.src-CN7-bWiO.js"
+      "parent": "dist/sankey.src-iodHULoj.js"
     },
     {
       "kind": "filesystem",
@@ -2309,9 +2309,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 6960,
-      "gzip": 2430,
+      "gzip": 2425,
       "brotli": 0,
-      "parent": "dist/sankey.src-CN7-bWiO.js"
+      "parent": "dist/sankey.src-iodHULoj.js"
     },
     {
       "kind": "filesystem",
@@ -2326,9 +2326,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 815,
-      "gzip": 415,
+      "gzip": 414,
       "brotli": 0,
-      "parent": "dist/sankey.src-CN7-bWiO.js"
+      "parent": "dist/sankey.src-iodHULoj.js"
     },
     {
       "kind": "filesystem",
@@ -2342,8 +2342,8 @@
       "name": "node_modules/highcharts/es-modules/Series/Scatter/ScatterSeries.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1011,
-      "gzip": 513,
+      "uncompressed": 1007,
+      "gzip": 507,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2377,7 +2377,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1061,
-      "gzip": 449,
+      "gzip": 448,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2394,9 +2394,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 403,
-      "gzip": 225,
+      "gzip": 226,
       "brotli": 0,
-      "parent": "dist/streamgraph.src-BTolu_Qd.js"
+      "parent": "dist/streamgraph.src-CCfXQzeT.js"
     },
     {
       "kind": "filesystem",
@@ -2411,9 +2411,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 87,
-      "gzip": 84,
+      "gzip": 85,
       "brotli": 0,
-      "parent": "dist/streamgraph.src-BTolu_Qd.js"
+      "parent": "dist/streamgraph.src-CCfXQzeT.js"
     },
     {
       "kind": "filesystem",
@@ -2427,10 +2427,10 @@
       "name": "node_modules/highcharts/es-modules/Series/TreeUtilities.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2435,
-      "gzip": 1037,
+      "uncompressed": 2410,
+      "gzip": 1022,
       "brotli": 0,
-      "parent": "dist/sankey.src-CN7-bWiO.js"
+      "parent": "dist/sankey.src-iodHULoj.js"
     },
     {
       "kind": "filesystem",
@@ -2445,9 +2445,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 298,
-      "gzip": 163,
+      "gzip": 162,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -2461,10 +2461,10 @@
       "name": "node_modules/highcharts/es-modules/Series/Waterfall/WaterfallSeries.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 6804,
-      "gzip": 2190,
+      "uncompressed": 6801,
+      "gzip": 2192,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -2481,7 +2481,7 @@
       "uncompressed": 210,
       "gzip": 133,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -2498,7 +2498,7 @@
       "uncompressed": 5142,
       "gzip": 1958,
       "brotli": 0,
-      "parent": "dist/AnimationUtilities-D1QHlSZB.js"
+      "parent": "dist/AnimationUtilities-CC86hooU.js"
     },
     {
       "kind": "filesystem",
@@ -2512,10 +2512,10 @@
       "name": "node_modules/highcharts/es-modules/Shared/Utilities.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 8439,
-      "gzip": 2826,
+      "uncompressed": 8429,
+      "gzip": 2827,
       "brotli": 0,
-      "parent": "dist/AnimationUtilities-D1QHlSZB.js"
+      "parent": "dist/AnimationUtilities-CC86hooU.js"
     },
     {
       "kind": "filesystem",
@@ -2529,8 +2529,8 @@
       "name": "node_modules/highcharts/es-modules/Stock/Navigator/ChartNavigatorComposition.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2263,
-      "gzip": 771,
+      "uncompressed": 2255,
+      "gzip": 761,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2546,8 +2546,8 @@
       "name": "node_modules/highcharts/es-modules/Stock/Navigator/Navigator.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 19950,
-      "gzip": 5394,
+      "uncompressed": 19933,
+      "gzip": 5389,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2563,8 +2563,8 @@
       "name": "node_modules/highcharts/es-modules/Stock/Navigator/NavigatorComposition.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 396,
-      "gzip": 224,
+      "uncompressed": 390,
+      "gzip": 222,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2581,7 +2581,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1829,
-      "gzip": 670,
+      "gzip": 668,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2597,8 +2597,8 @@
       "name": "node_modules/highcharts/es-modules/Stock/Navigator/NavigatorSymbols.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 348,
-      "gzip": 203,
+      "uncompressed": 339,
+      "gzip": 193,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2614,7 +2614,7 @@
       "name": "node_modules/highcharts/es-modules/Stock/Scrollbar/Scrollbar.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 7991,
+      "uncompressed": 7990,
       "gzip": 2217,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
@@ -2648,8 +2648,8 @@
       "name": "node_modules/highcharts/es-modules/Stock/Utilities/StockUtilities.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 168,
-      "gzip": 122,
+      "uncompressed": 159,
+      "gzip": 115,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2666,9 +2666,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 251,
-      "gzip": 131,
+      "gzip": 130,
       "brotli": 0,
-      "parent": "dist/highchartsMoreCustom-DV98jQNq.js"
+      "parent": "dist/highchartsMoreCustom-C-KRTbcr.js"
     },
     {
       "kind": "filesystem",
@@ -2683,7 +2683,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3626,
-      "gzip": 883,
+      "gzip": 878,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     }
@@ -2727,31 +2727,31 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/dependency-wheel.src-D1iLdye7.js",
+      "source": "dist/dependency-wheel.src-CExTezDC.js",
       "target": "node_modules/highcharts/es-modules/masters/modules/dependency-wheel.src.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/highchartsMoreCustom-DV98jQNq.js",
+      "source": "dist/highchartsMoreCustom-C-KRTbcr.js",
       "target": "src/highchartsMoreCustom.ts",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/pattern-fill.src-DkmvcAg7.js",
+      "source": "dist/pattern-fill.src-Dhpb5me4.js",
       "target": "node_modules/highcharts/es-modules/masters/modules/pattern-fill.src.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/sankey.src-CN7-bWiO.js",
+      "source": "dist/sankey.src-iodHULoj.js",
       "target": "node_modules/highcharts/es-modules/masters/modules/sankey.src.js",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/streamgraph.src-BTolu_Qd.js",
+      "source": "dist/streamgraph.src-CCfXQzeT.js",
       "target": "node_modules/highcharts/es-modules/masters/modules/streamgraph.src.js",
       "original": null
     }
