@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.14.0",
-    "generatedAt": "2026-12-19T16:47:11.137Z",
+    "generatedAt": "2026-12-20T12:10:19.592Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -21,8 +21,8 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 30814,
-      "gzip": 1867,
+      "uncompressed": 30741,
+      "gzip": 1866,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -172,8 +172,8 @@
       "kind": "asset",
       "name": "dist/dpuse-tool-highcharts-visualiser.es.js",
       "type": "script",
-      "uncompressed": 413751,
-      "gzip": 117605,
+      "uncompressed": 413554,
+      "gzip": 117582,
       "brotli": 0
     },
     {
@@ -245,7 +245,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1941,
-      "gzip": 754,
+      "gzip": 753,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -262,7 +262,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 5258,
-      "gzip": 1589,
+      "gzip": 1588,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -330,7 +330,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 9584,
-      "gzip": 2484,
+      "gzip": 2483,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -364,7 +364,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 5129,
-      "gzip": 1370,
+      "gzip": 1369,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -398,7 +398,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 6216,
-      "gzip": 1595,
+      "gzip": 1594,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -415,7 +415,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2658,
-      "gzip": 748,
+      "gzip": 747,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -432,7 +432,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3536,
-      "gzip": 1048,
+      "gzip": 1047,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -483,7 +483,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 8402,
-      "gzip": 2323,
+      "gzip": 2322,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -517,7 +517,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3353,
-      "gzip": 1075,
+      "gzip": 1074,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -636,7 +636,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 9680,
-      "gzip": 1756,
+      "gzip": 1755,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -687,7 +687,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1105,
-      "gzip": 406,
+      "gzip": 405,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -704,7 +704,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3725,
-      "gzip": 1204,
+      "gzip": 1203,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -754,7 +754,7 @@
       "name": "node_modules/highcharts/es-modules/Accessibility/Utils/HTMLUtilities.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3552,
+      "uncompressed": 3540,
       "gzip": 1204,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
@@ -805,8 +805,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Axis/Axis.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 33790,
-      "gzip": 10039,
+      "uncompressed": 33791,
+      "gzip": 10038,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -857,7 +857,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1541,
-      "gzip": 637,
+      "gzip": 636,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -874,7 +874,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1064,
-      "gzip": 480,
+      "gzip": 479,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -891,7 +891,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 3622,
-      "gzip": 1472,
+      "gzip": 1471,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -959,7 +959,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2774,
-      "gzip": 919,
+      "gzip": 918,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1043,8 +1043,8 @@
       "name": "node_modules/highcharts/es-modules/Core/Chart/Chart.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 30533,
-      "gzip": 9219,
+      "uncompressed": 30535,
+      "gzip": 9213,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1095,7 +1095,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2062,
-      "gzip": 894,
+      "gzip": 895,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1197,7 +1197,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 15717,
-      "gzip": 4550,
+      "gzip": 4549,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1231,7 +1231,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 15834,
-      "gzip": 4444,
+      "gzip": 4443,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1315,7 +1315,7 @@
       "name": "node_modules/highcharts/es-modules/Core/Renderer/SVG/SVGLabel.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5767,
+      "uncompressed": 5769,
       "gzip": 1670,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
@@ -1333,7 +1333,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 10556,
-      "gzip": 3758,
+      "gzip": 3757,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1367,7 +1367,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 5279,
-      "gzip": 1788,
+      "gzip": 1787,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1384,7 +1384,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1280,
-      "gzip": 472,
+      "gzip": 473,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1418,7 +1418,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2867,
-      "gzip": 1064,
+      "gzip": 1063,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1537,7 +1537,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 15477,
-      "gzip": 5056,
+      "gzip": 5055,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1690,7 +1690,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 5196,
-      "gzip": 1693,
+      "gzip": 1694,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1724,7 +1724,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 17859,
-      "gzip": 1744,
+      "gzip": 1743,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1740,8 +1740,8 @@
       "name": "node_modules/highcharts/es-modules/masters/highcharts.src.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2223,
-      "gzip": 813,
+      "uncompressed": 2224,
+      "gzip": 811,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -1918,7 +1918,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 298,
-      "gzip": 166,
+      "gzip": 167,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2207,7 +2207,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 4131,
-      "gzip": 1538,
+      "gzip": 1537,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2377,7 +2377,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1061,
-      "gzip": 448,
+      "gzip": 449,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2546,8 +2546,8 @@
       "name": "node_modules/highcharts/es-modules/Stock/Navigator/Navigator.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 19933,
-      "gzip": 5389,
+      "uncompressed": 19937,
+      "gzip": 5390,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     },
@@ -2614,7 +2614,7 @@
       "name": "node_modules/highcharts/es-modules/Stock/Scrollbar/Scrollbar.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 7990,
+      "uncompressed": 7991,
       "gzip": 2217,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
@@ -2675,15 +2675,15 @@
       "name": "src/index.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5555
+      "uncompressed": 5511
     },
     {
       "kind": "chunk",
       "name": "src/index.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3626,
-      "gzip": 878,
+      "uncompressed": 3503,
+      "gzip": 877,
       "brotli": 0,
       "parent": "dist/dpuse-tool-highcharts-visualiser.es.js"
     }

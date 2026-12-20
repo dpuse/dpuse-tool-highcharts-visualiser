@@ -91,7 +91,7 @@ License data is updated each time `npm run document` is run, using [CycloneDX](h
 
 The dependency tree below shows how each package in the table above is reached — direct and transitive — along with its installed version, release date, and update status. A package that does not ship itself, such as one whose parts are bundled separately, is left out and what ships beneath it is shown in its place. Packages flagged ❗ have a newer version available; ⚠️ indicates a package that hasn't been updated in the last 6 months or longer. Neither flag necessarily indicates a problem: we let new releases stabilise before upgrading, and some packages are mature and stable (have limited or no dependencies), so they require no active development.
 
-- **[highcharts](https://github.com/highcharts/highcharts-dist)** 13.1.1 — 2 mths ago: 2026-09-20
+- **[highcharts](https://github.com/highcharts/highcharts-dist)** 13.1.1 — 3 mths ago: 2026-09-20
 
 <!-- DEPENDENCY_LICENSES_END -->
 
@@ -105,11 +105,11 @@ _Note: Sonda's Vite reports currently exclude CSS files, since Vite does not gen
 
 | Chunk/Module/File                                                                                                                                                 | Composition                                                                                     |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- |
-| **All 12 files**                                                                                                                                                  | 624.8&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;192.7&nbsp;kB                                               |
-| **dist/dpuse-tool-highcharts-visualiser.es.js**                                                                                                                   | 404.1&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;114.8&nbsp;kB&nbsp;·&nbsp;64.7%&nbsp;of&nbsp;the&nbsp;build |
+| **All 12 files**                                                                                                                                                  | 624.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;192.7&nbsp;kB                                               |
+| **dist/dpuse-tool-highcharts-visualiser.es.js**                                                                                                                   | 403.9&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;114.8&nbsp;kB&nbsp;·&nbsp;64.7%&nbsp;of&nbsp;the&nbsp;build |
 | &nbsp;&nbsp;&nbsp;&nbsp;highcharts → es-modules/Core/Axis/Axis.js + 81 more                                                                                       | `██████████████████░░`&nbsp;91.7%&nbsp;·&nbsp;370.4&nbsp;kB                                     |
-| &nbsp;&nbsp;&nbsp;&nbsp;src → index.ts                                                                                                                            | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.9%&nbsp;·&nbsp;3.5&nbsp;kB                                        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                                                       | `█░░░░░░░░░░░░░░░░░░░`&nbsp;7.4%&nbsp;·&nbsp;30.1&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;src → index.ts                                                                                                                            | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.8%&nbsp;·&nbsp;3.4&nbsp;kB                                        |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                                                       | `█░░░░░░░░░░░░░░░░░░░`&nbsp;7.4%&nbsp;·&nbsp;30.0&nbsp;kB                                       |
 | **dist/CenteredUtilities-DJVQlg5l.js**                                                                                                                            | 57.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;19.7&nbsp;kB&nbsp;·&nbsp;9.2%&nbsp;of&nbsp;the&nbsp;build    |
 | &nbsp;&nbsp;&nbsp;&nbsp;highcharts → es-modules/Core/Series/Series.js + 9 more                                                                                    | `███████████████████░`&nbsp;93.3%&nbsp;·&nbsp;53.9&nbsp;kB                                      |
 | &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                                                                                                       | `█░░░░░░░░░░░░░░░░░░░`&nbsp;6.7%&nbsp;·&nbsp;3.8&nbsp;kB                                        |

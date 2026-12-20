@@ -13,11 +13,14 @@ import type { Chart, Options, SeriesOptionsType } from 'highcharts/highcharts.sr
 export type { Options as HighchartsOptions } from 'highcharts/highcharts.src';
 
 // ── DPUse Framework
-import type { PresentationCartesianTypeId, PresentationPolarTypeId, PresentationRangeTypeId, PresentationView, PresentationVisualContentConfig } from '@dpuse/dpuse-shared';
+import type { CartesianChartOptions, CartesianChartVisualiserInterface, PeriodFlowBoundariesChartVisualiserInterface } from '@dpuse/dpuse-shared';
+import type { PolarChartOptions, PolarChartVisualiserInterface, PresentationCartesianTypeId, PresentationPolarTypeId } from '@dpuse/dpuse-shared';
+import type { PresentationRangeTypeId, PresentationVisualContentConfig, RangeChartOptions, RangeChartVisualiserInterface } from '@dpuse/dpuse-shared';
+import type { ThemedVisualiserInterface, VendorOptionsVisualiserInterface, VisualiserView } from '@dpuse/dpuse-shared';
 
 // ── Types ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-export interface HighchartsView extends PresentationView {
+export interface HighchartsView extends VisualiserView {
     chart: Chart;
 }
 
@@ -59,12 +62,20 @@ const state = {
 
 // ── Tools ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-export class Tool {
+export class Tool
+    implements
+        CartesianChartVisualiserInterface,
+        PeriodFlowBoundariesChartVisualiserInterface,
+        PolarChartVisualiserInterface,
+        RangeChartVisualiserInterface,
+        ThemedVisualiserInterface,
+        VendorOptionsVisualiserInterface
+{
     // Actions - Render cartesian chart.
-    renderCartesianChart(typeId: PresentationCartesianTypeId, contentConfig: PresentationVisualContentConfig, renderTo: HTMLElement, callback?: () => void): HighchartsView {
-        const type = CARTESIAN_SERIES_TYPE_MAP[typeId];
+    renderCartesianChart(contentConfig: PresentationVisualContentConfig, renderTo: HTMLElement, options: CartesianChartOptions, callback?: () => void): Promise<HighchartsView> {
+        const type = CARTESIAN_SERIES_TYPE_MAP[options.typeId];
         const series: SeriesOptionsType[] = Array.from(contentConfig.data.measures, (measure) => ({ type, name: measure.name, data: measure.values }));
-        const options: Options = {
+        const chartOptions: Options = {
             chart: { type },
             plotOptions: { series: { borderColor: '#333' } },
             series,
@@ -72,32 +83,21 @@ export class Tool {
             xAxis: { categories: contentConfig.data.dimension.values.map((value) => value.label?.text ?? '') },
             yAxis: { title: { text: contentConfig.title.text } }
         };
-        const chart = Highcharts.chart(renderTo, options, callback);
-        return {
-            chart,
-            resize: () => {
-                chart.reflow();
-            },
-            vendorId: HIGHCHARTS_ID
-        };
+        const chart = Highcharts.chart(renderTo, chartOptions, callback);
+        return Promise.resolve(constructView(chart));
     }
 
     // Actions - Render.
-    async render(options: Options, renderTo: HTMLElement, callback?: () => void): Promise<unknown> {
+    // The options are Highcharts' own, which a caller reads from JSON and so cannot type.
+    async render(chartOptions: Record<string, unknown>, renderTo: HTMLElement, _options?: never, callback?: () => void): Promise<HighchartsView> {
         await Promise.all([this.loadHighchartsMore(), this.loadPatternFill()]);
 
-        const chart = Highcharts.chart(renderTo, options, callback);
-        return {
-            chart,
-            resize: () => {
-                chart.reflow();
-            },
-            vendorId: HIGHCHARTS_ID
-        };
+        const chart = Highcharts.chart(renderTo, chartOptions as Options, callback);
+        return constructView(chart);
     }
 
     // Actions - Render period flow & boundaries chart.
-    async renderPeriodFlowBoundaries(contentConfig: PresentationVisualContentConfig, renderTo: HTMLElement, callback?: () => void): Promise<HighchartsView> {
+    async renderPeriodFlowBoundaries(contentConfig: PresentationVisualContentConfig, renderTo: HTMLElement, _options?: never, callback?: () => void): Promise<HighchartsView> {
         await this.loadHighchartsMore();
 
         const series: SeriesOptionsType[] = Array.from(contentConfig.data.measures, (measure) => ({ type: 'waterfall', name: measure.name, data: measure.values }));
@@ -109,7 +109,7 @@ export class Tool {
         // }
         // series.push({ type: type.options.highchartsType, name: 'Unknown', data });
 
-        const options: Options = {
+        const chartOptions: Options = {
             chart: { type: 'waterfall' },
             plotOptions: { series: { borderColor: '#333' } },
             series,
@@ -118,24 +118,18 @@ export class Tool {
             yAxis: { title: { text: contentConfig.title.text } }
         };
 
-        const chart = Highcharts.chart(renderTo, options, callback);
-        return {
-            chart,
-            resize: () => {
-                chart.reflow();
-            },
-            vendorId: HIGHCHARTS_ID
-        };
+        const chart = Highcharts.chart(renderTo, chartOptions, callback);
+        return constructView(chart);
     }
 
     // Actions - Render polar chart.
-    async renderPolarChart(typeId: PresentationPolarTypeId, contentConfig: PresentationVisualContentConfig, renderTo: HTMLElement, callback?: () => void): Promise<HighchartsView> {
+    async renderPolarChart(contentConfig: PresentationVisualContentConfig, renderTo: HTMLElement, options: PolarChartOptions, callback?: () => void): Promise<HighchartsView> {
         await this.loadHighchartsMore();
 
-        const type = POLAR_SERIES_TYPE_MAP[typeId];
+        const type = POLAR_SERIES_TYPE_MAP[options.typeId];
         const series: SeriesOptionsType[] = Array.from(contentConfig.data.measures, (measure) => ({ type, name: measure.name, data: measure.values }));
 
-        const options: Options = {
+        const chartOptions: Options = {
             chart: { polar: true },
             plotOptions: { series: { borderColor: '#333' } },
             series,
@@ -144,21 +138,15 @@ export class Tool {
             yAxis: { title: { text: contentConfig.title.text } }
         };
 
-        const chart = Highcharts.chart(renderTo, options, callback);
-        return {
-            chart,
-            resize: () => {
-                chart.reflow();
-            },
-            vendorId: HIGHCHARTS_ID
-        };
+        const chart = Highcharts.chart(renderTo, chartOptions, callback);
+        return constructView(chart);
     }
 
     // Actions - Render range chart.
-    async renderRangeChart(typeId: PresentationRangeTypeId, contentConfig: PresentationVisualContentConfig, renderTo: HTMLElement, callback?: () => void): Promise<HighchartsView> {
+    async renderRangeChart(contentConfig: PresentationVisualContentConfig, renderTo: HTMLElement, options: RangeChartOptions, callback?: () => void): Promise<HighchartsView> {
         await this.loadHighchartsMore();
 
-        const type = RANGE_SERIES_TYPE_MAP[typeId];
+        const type = RANGE_SERIES_TYPE_MAP[options.typeId];
         const series: SeriesOptionsType[] = [];
         const data = [];
         for (let index = 0; index < contentConfig.data.dimension.values.length; index++) {
@@ -166,8 +154,8 @@ export class Tool {
         }
         series.push({ type, name: 'Unknown', data });
 
-        const options: Options = {
-            chart: { type, inverted: typeId === 'bar' ? true : false },
+        const chartOptions: Options = {
+            chart: { type, inverted: options.typeId === 'bar' ? true : false },
             plotOptions: { series: { borderColor: '#333' } },
             series,
             title: { text: contentConfig.title.text },
@@ -175,14 +163,8 @@ export class Tool {
             yAxis: { title: { text: contentConfig.title.text } }
         };
 
-        const chart = Highcharts.chart(renderTo, options, callback);
-        return {
-            chart,
-            resize: () => {
-                chart.reflow();
-            },
-            vendorId: HIGHCHARTS_ID
-        };
+        const chart = Highcharts.chart(renderTo, chartOptions, callback);
+        return constructView(chart);
     }
 
     // Set color mode.
@@ -229,4 +211,19 @@ export class Tool {
         await import('highcharts/es-modules/masters/modules/streamgraph.src.js');
         state.isStreamgraphModuleLoaded = true;
     }
+}
+
+// ── Helpers ──────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+function constructView(chart: Chart): HighchartsView {
+    return {
+        chart,
+        destroy: () => {
+            chart.destroy();
+        },
+        resize: () => {
+            chart.reflow();
+        },
+        vendorId: HIGHCHARTS_ID
+    };
 }
