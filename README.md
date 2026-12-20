@@ -7,7 +7,6 @@
 [![CodeQL](https://github.com/dpuse/dpuse-tool-highcharts-visualiser/actions/workflows/codeql.yml/badge.svg)](https://github.com/dpuse/dpuse-tool-highcharts-visualiser/security/code-scanning)
 ![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdpuse%2Fdpuse-tool-highcharts-visualiser%2Fmain%2Fcode-health-reports%2Fvitest%2Fbadge.json)
 [![DPUse version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.dpuse.app%2Fconfigs%2Fdpuse-tool-highcharts-visualiser&query=%24.data.version&prefix=v&label=DPUse&color=blue)](https://github.com/dpuse/dpuse-tool-highcharts-visualiser/releases/latest)
-[![npm version](https://img.shields.io/npm/v/@dpuse/dpuse-tool-highcharts-visualiser?label=npm)](https://www.npmjs.com/package/@dpuse/dpuse-tool-highcharts-visualiser)
 
 A TypeScript wrapper for Highcharts that implements the Data Positioning chart-rendering interface. It optimizes browser memory usage by maintaining a single Highcharts instance shared across all presenters, loading optional modules only as needed.
 
@@ -31,15 +30,9 @@ A TypeScript wrapper for Highcharts that implements the Data Positioning chart-r
 
 ## Usage
 
-This [package](https://www.npmjs.com/package/@dpuse/dpuse-tool-highcharts-visualiser) is available on [npm](https://www.npmjs.com/). Install it with:
+This tool is automatically uploaded to the DPUse Engine cloud once released and becomes instantly available to all new browser app instances, with existing instances notified of the update.
 
-```bash
-npm install @dpuse/dpuse-tool-highcharts-visualiser
-```
-
-_Requires [Node.js](https://nodejs.org/) 26 or later, [npm](https://www.npmjs.com/) 12 or later._
-
-To work on the source instead, clone this repository.
+You may view or clone this repository for your own purposes, such as building a new, similar tool, though there is currently no process to accept third-party tools into DPUse at this stage.
 
 ```bash
 git clone https://github.com/dpuse/dpuse-tool-highcharts-visualiser.git
@@ -47,15 +40,13 @@ cd dpuse-tool-highcharts-visualiser
 npm install
 ```
 
-_Working on the source also requires [TypeScript](https://www.typescriptlang.org/) 6.0.3 or a later 6.0 release. Later versions, including TypeScript 7, are not supported yet._
+_Requires [Node.js](https://nodejs.org/) 26 or later, [npm](https://www.npmjs.com/) 12 or later, and [TypeScript](https://www.typescriptlang.org/) 6.0.3 or a later 6.0 release. Later versions, including TypeScript 7, are not supported yet._
 
 This repository is managed using the common set of actions provided by [@dpuse/dpuse-development](https://github.com/dpuse/dpuse-development). See the `scripts` block in [package.json](https://github.com/dpuse/dpuse-tool-highcharts-visualiser/blob/main/package.json) for details.
 
 ### Release Status
 
-DPUse is a new product, and this package is a release candidate: complete and in use across DPUse, but not yet at its first stable release.
-
-The last number of the version increases with every push to GitHub, whether or not that push is released, so the versions of consecutive releases can skip numbers, for example from 1.1.120 to 1.1.124. Until the first stable release, any release may include changes that need updates in the projects that use it, so depend on an exact version to avoid unexpected changes. Once stable, versions will follow [Semantic Versioning](https://semver.org): breaking changes in the first number, new features in the second and fixes in the last.
+DPUse is a new product, and this tool is a release candidate: complete and in use across DPUse, but not yet at its first stable release.
 
 Every release is listed on the [Releases](https://github.com/dpuse/dpuse-tool-highcharts-visualiser/releases) page.
 
